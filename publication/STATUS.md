@@ -1,5 +1,7 @@
 # Publication status
 
+As of 2026-12-19, the public Mozilla add-on API reports version 1.1.0 as public. The entries below record their original verification dates; check the Mozilla listing for the current version. Version 1.1.1 updates GitHub links and requires a separate Mozilla submission.
+
 ## 1.1.0 toolbar menu improvement
 
 Version 1.1.0 includes direct downloads and adds **Open all tabs in this window**
