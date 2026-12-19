@@ -4,7 +4,7 @@ Version 1.0.x is the supported release line. Use the latest published helper
 installer and approved Mozilla add-on version.
 
 Please report a potential vulnerability through
-[GitHub private vulnerability reporting](https://github.com/aspendesign/chrome-hop/security/advisories/new).
+[GitHub private vulnerability reporting](https://github.com/avaisdav/chrome-hop/security/advisories/new).
 Do not include personal URLs, access tokens, cookies or browser-profile data.
 Include the affected version, a harmless reproduction and expected impact.
 No paid bounty or response-time guarantee is offered.

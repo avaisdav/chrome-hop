@@ -3,7 +3,7 @@
   "name": "Chrome Hop — Open in Chrome",
   "version": "1.1.0",
   "description": "Open the current Firefox tab in Google Chrome with one click. Windows helper required. No tracking or website scripts.",
-  "homepage_url": "https://github.com/aspendesign/chrome-hop",
+  "homepage_url": "https://github.com/avaisdav/chrome-hop",
   "permissions": ["activeTab", "nativeMessaging", "menus"],
   "optional_permissions": ["tabs"],
   "background": {"scripts": ["background.js"]},

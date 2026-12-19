@@ -9,8 +9,8 @@ Left-click opens the current tab immediately. Right-click the toolbar button
 and choose **Open all tabs in this window** to send the window’s web tabs to
 Chrome, in order. Unsupported pages are skipped and Firefox tabs stay open.
 
-**[↓ Download for Windows](https://github.com/aspendesign/chrome-hop/releases/latest/download/ChromeHop-Setup-windows-x64.exe)**
-· **[View releases on GitHub](https://github.com/aspendesign/chrome-hop/releases/latest)**
+**[↓ Download for Windows](https://github.com/avaisdav/chrome-hop/releases/latest/download/ChromeHop-Setup-windows-x64.exe)**
+· **[View releases on GitHub](https://github.com/avaisdav/chrome-hop/releases/latest)**
 · **[Installation](docs/INSTALL.md)** · **[Privacy](docs/PRIVACY.md)**
 
 > **Distribution status, verified October 21, 2026:** **1.1.0 is public on GitHub**.
@@ -24,7 +24,7 @@ Chrome, in order. Unsupported pages are skipped and Firefox tabs stay open.
 
 1. Install **Chrome Hop — Open in Chrome** from Mozilla Add-ons when the listed
    version is available.
-2. Click **[Download for Windows](https://github.com/aspendesign/chrome-hop/releases/latest/download/ChromeHop-Setup-windows-x64.exe)**.
+2. Click **[Download for Windows](https://github.com/avaisdav/chrome-hop/releases/latest/download/ChromeHop-Setup-windows-x64.exe)**.
    Open the downloaded **ChromeHop-Setup-windows-x64.exe** and follow the installer.
    It installs just for you, with no administrator access or runtime downloads.
 3. Pin Chrome Hop to Firefox’s toolbar, open a web page, and click the icon.

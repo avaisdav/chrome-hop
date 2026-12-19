@@ -27,8 +27,8 @@ test('unknown or inherited hash cannot inject UI or crash the setup page',async(
 });
 test('download starts from a fixed release asset; GitHub remains a separate option',()=>{
   const html=fs.readFileSync(path.join(root,'extension/help.html'),'utf8');
-  assert.match(html,/<a id="download"[^>]*href="https:\/\/github\.com\/aspendesign\/chrome-hop\/releases\/latest\/download\/ChromeHop-Setup-windows-x64\.exe"/);
-  assert.match(html,/class="button secondary"[^>]*href="https:\/\/github\.com\/aspendesign\/chrome-hop\/releases\/latest"/);
+  assert.match(html,/<a id="download"[^>]*href="https:\/\/github\.com\/avaisdav\/chrome-hop\/releases\/latest\/download\/ChromeHop-Setup-windows-x64\.exe"/);
+  assert.match(html,/class="button secondary"[^>]*href="https:\/\/github\.com\/avaisdav\/chrome-hop\/releases\/latest"/);
   assert.doesNotMatch(html,/<script[^>]*src="https?:/);
   assert.doesNotMatch(source,/sendNativeMessage|fetch\s*\(|XMLHttpRequest|innerHTML/);
 });
