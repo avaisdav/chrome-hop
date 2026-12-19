@@ -8,7 +8,7 @@ from run import ROOT,run
 tag=os.environ.get('RELEASE_TAG','')
 if not re.fullmatch(r'v\d+\.\d+\.\d+',tag):raise SystemExit('Invalid release tag')
 target=ROOT/'.local/amo-download';target.mkdir(parents=True,exist_ok=True)
-run(['gh','release','download',tag,'--repo',os.environ.get('GITHUB_REPOSITORY','aspendesign/chrome-hop'),'--dir',target,'--pattern','*amo-submission.zip','--pattern','SHA256SUMS.txt'])
+run(['gh','release','download',tag,'--repo',os.environ.get('GITHUB_REPOSITORY','avaisdav/chrome-hop'),'--dir',target,'--pattern','*amo-submission.zip','--pattern','SHA256SUMS.txt'])
 package=target/f'chrome-hop-{tag[1:]}-amo-submission.zip'
 rows=(target/'SHA256SUMS.txt').read_text().splitlines()
 expected=next(row.split()[0] for row in rows if row.endswith('  '+package.name))

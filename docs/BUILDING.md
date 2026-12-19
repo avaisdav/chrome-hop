@@ -3,7 +3,7 @@
 ## Pinned tools
 
 Windows builds use Go **1.27.5**, Node.js **24.15.0**, Mozilla `web-ext`
-**10.8.0**, and Inno Setup **7.1.0 x64**. Python 3.11 or later orchestrates
+**10.10.0**, and Inno Setup **7.1.0 x64**. Python 3.11 or later orchestrates
 development commands with the standard library. Pillow is optional, used only
 to regenerate already-committed original icons; it is not part of the build.
 

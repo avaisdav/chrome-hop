@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.1 - 2026-12-19
+
+- Update project and installer links following the GitHub account rename.
+- Retain the existing extension and native-host IDs for compatibility.
+- Refresh release tooling and correct the recorded build-tool version.
+
 ## 1.1.0 — 2026-10-21
 
 - Keep immediate one-click opening of the current tab.
