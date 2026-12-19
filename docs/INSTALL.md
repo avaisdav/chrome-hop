@@ -3,8 +3,8 @@
 Chrome Hop opens the current Firefox web page in Google Chrome on Windows 11.
 There are two small installations: the Firefox add-on and its Windows helper.
 
-1. Install **Chrome Hop — Open in Chrome** from Mozilla Add-ons when its listed release is available. The [release page](https://github.com/aspendesign/chrome-hop/releases/latest) records the current Mozilla status. An unsigned submission ZIP is for reviewers/development and cannot be installed in normal Firefox.
-2. Click **[Download for Windows](https://github.com/aspendesign/chrome-hop/releases/latest/download/ChromeHop-Setup-windows-x64.exe)**. Open **ChromeHop-Setup-windows-x64.exe** from Firefox’s downloads menu and follow the installer. It installs just for your account, with no administrator prompt.
+1. Install **Chrome Hop — Open in Chrome** from Mozilla Add-ons when its listed release is available. The [release page](https://github.com/avaisdav/chrome-hop/releases/latest) records the current Mozilla status. An unsigned submission ZIP is for reviewers/development and cannot be installed in normal Firefox.
+2. Click **[Download for Windows](https://github.com/avaisdav/chrome-hop/releases/latest/download/ChromeHop-Setup-windows-x64.exe)**. Open **ChromeHop-Setup-windows-x64.exe** from Firefox’s downloads menu and follow the installer. It installs just for your account, with no administrator prompt.
 3. In Firefox, open the extensions menu (the puzzle piece), find Chrome Hop, open its settings menu, and choose **Pin to Toolbar**.
 4. Open any HTTP or HTTPS page and click the Chrome Hop button. Chrome opens the same address. The Firefox tab stays open.
 
@@ -19,7 +19,7 @@ usernames/passwords are not supported.
   screen. The installer downloads immediately. **View on GitHub** is a separate
   button if you want to inspect the source, release notes or checksums first.
 - **From this guide:** use the direct download link in step 2.
-- **From GitHub:** open the [latest release](https://github.com/aspendesign/chrome-hop/releases/latest)
+- **From GitHub:** open the [latest release](https://github.com/avaisdav/chrome-hop/releases/latest)
   and choose **ChromeHop-Setup-windows-x64.exe**. The versioned **Setup** file is
   identical. Source ZIPs and the standalone helper are developer artifacts.
 

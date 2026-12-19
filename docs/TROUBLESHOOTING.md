@@ -2,7 +2,7 @@
 
 ## A setup page opens when I click
 
-Install the Windows helper from the [official release](https://github.com/aspendesign/chrome-hop/releases/latest).
+Install the Windows helper from the [official release](https://github.com/avaisdav/chrome-hop/releases/latest).
 If it is already installed, run that installer again to repair its Firefox
 registration. The helper and Firefox must run under the same Windows account.
 Do not run Firefox as another user or as administrator.
@@ -60,5 +60,5 @@ the installed absolute `chrome-hop.exe` path. Repair with the installer rather
 than copying commands from third-party helper packages.
 
 No URL logs exist to upload. Report the error heading, Windows/Firefox/Chrome
-versions and helper version at [GitHub Issues](https://github.com/aspendesign/chrome-hop/issues).
+versions and helper version at [GitHub Issues](https://github.com/avaisdav/chrome-hop/issues).
 Omit browsing data, access tokens and private links.

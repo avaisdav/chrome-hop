@@ -11,7 +11,7 @@ Firefox sessions, passwords, cookies, and page content are not transferred.
 
 Chrome Hop makes no network requests itself. It has no telemetry, account,
 background service, updater, or downloaded runtime. It does not change your
-default browser. The source is public at github.com/aspendesign/chrome-hop.
+default browser. The source is public at github.com/avaisdav/chrome-hop.
 
 Google Chrome Stable must be installed in its normal Windows location.
 Custom browser executable paths, Chrome Beta/Canary and other Chromium
