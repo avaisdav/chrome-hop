@@ -29,9 +29,9 @@ def checksums():
 def main():
     local=ROOT/'.tools/go/bin/go.exe'
     go=local if local.exists() else shutil.which('go')
-    if not go:raise RuntimeError('Go 1.27.3 is required')
+    if not go:raise RuntimeError('Go 1.27.5 is required')
     actual=run([go,'version']).stdout.decode()
-    if 'go1.27.3 ' not in actual: raise RuntimeError('Expected pinned Go 1.27.3')
+    if 'go1.27.5 ' not in actual: raise RuntimeError('Expected pinned Go 1.27.5')
     env=os.environ.copy();env.update(GOOS='windows',GOARCH='amd64',GOAMD64='v1',CGO_ENABLED='0',GOTOOLCHAIN='local')
     staging=ROOT/'.local/build';staging.mkdir(parents=True,exist_ok=True)
     helper=staging/'chrome-hop.exe'
@@ -59,7 +59,7 @@ def main():
     installer_reproducible=first==installer.read_bytes()
     # Stable filename supports a permanent, direct latest-release download link.
     shutil.copyfile(installer,DIST/'ChromeHop-Setup-windows-x64.exe')
-    metadata={'version':VERSION,'go':'1.27.3','web-ext':'10.8.0','inno':'7.1.0',
+    metadata={'version':VERSION,'go':'1.27.5','web-ext':'10.8.0','inno':'7.1.0',
       'extension_id':'chrome-hop@aspendesign.github.io','host':'io.github.aspendesign.chrome_hop',
       'helper_reproducible':True,'extension_reproducible':True,
       'installer_reproducible':installer_reproducible,
